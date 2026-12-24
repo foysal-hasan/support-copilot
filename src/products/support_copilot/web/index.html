@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support copilot</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <a class="home" href="/" aria-label="All products">◂</a><strong>Support copilot</strong>
+  <nav aria-label="Main"><a href="#tickets">Tickets</a><a href="#knowledge">Knowledge</a><a href="#quality">Quality</a></nav>
+  <div class="who" id="who"></div>
+</header>
+<p id="message" role="status" aria-live="polite"></p>
+<main id="tickets-view" class="desk" hidden>
+  <aside aria-label="Ticket list">
+    <button id="new-ticket" type="button" class="main">New ticket</button>
+    <label class="filter">Show <select id="status"><option value="">All tickets</option><option value="working">Working</option><option value="review">To review</option><option value="escalated">Escalated</option><option value="approved">Approved</option><option value="resolved">Resolved</option></select></label>
+    <ul id="ticket-list"></ul>
+    <button id="older" type="button" class="link" hidden>Show older</button>
+  </aside>
+  <section id="ticket" tabindex="-1" aria-label="Ticket"></section>
+  <section id="evidence" aria-label="Help passages"></section>
+</main>
+<main id="knowledge-view" class="page" hidden>
+  <h1>Knowledge</h1>
+  <p>Replies are drafted only from these documents. Each heading starts a new passage. Search understands English.</p>
+  <div class="row">
+    <label class="file">Add .md or .txt files <input id="files" type="file" multiple accept=".md,.markdown,.txt"></label>
+    <button id="write" type="button">Write a document</button>
+    <button id="sample" type="button">Add an example company</button>
+  </div>
+  <form id="editor" hidden>
+    <label>Title <input name="title" maxlength="200" required></label>
+    <label>Text (Markdown) <textarea name="body" rows="14" required></textarea></label>
+    <div class="row"><button class="main">Save</button><button type="button" id="cancel">Cancel</button></div>
+  </form>
+  <div class="scroll"><table><thead><tr><th scope="col">Document</th><th scope="col">Passages</th><th scope="col">Search</th><th scope="col">Helpful</th><th scope="col">Not helpful</th><th scope="col"><span class="hide">Actions</span></th></tr></thead><tbody id="documents"></tbody></table></div>
+  <button id="older-documents" type="button" class="link" hidden>Show older</button>
+</main>
+<main id="quality-view" class="page" hidden>
+  <h1>Quality</h1>
+  <div id="stats"></div>
+</main>
+</body>
+</html>
