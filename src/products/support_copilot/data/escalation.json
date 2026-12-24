@@ -1,0 +1,9 @@
+{
+  "_note": "Illustrative rules. A ticket that matches one goes to a person before any retrieval or AI step.",
+  "rules": [
+    {"id": "security", "reason": "Possible account takeover or data exposure", "patterns": ["hacked", "someone else (?:is|was|has|logged)", "data (?:breach|leak)", "phishing", "stolen", "unauthori[sz]ed", "see (?:another|other) (?:customer|company|user)"]},
+    {"id": "legal", "reason": "Legal or privacy request", "patterns": ["lawyer", "legal action", "sue you", "court", "gdpr", "subpoena"]},
+    {"id": "wellbeing", "reason": "The customer may need urgent personal help", "patterns": ["suicid\\w*", "kill myself", "hurt myself", "end my life"]},
+    {"id": "human", "reason": "The customer asked for a person", "patterns": ["(?:speak|talk) (?:to|with) (?:a |an )?(?:real |actual )?(?:human|person|manager|supervisor|agent)", "stop (?:sending )?(?:automated|bot)"]}
+  ]
+}
