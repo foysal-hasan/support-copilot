@@ -1,0 +1,50 @@
+{"split": "dev", "query": "the password reset email never arrived", "relevant": ["Account access > Reset your password"]}
+{"split": "test", "query": "my reset link says it has expired", "relevant": ["Account access > Reset your password"]}
+{"split": "dev", "query": "I got a new phone and cannot get past the 6 digit code", "relevant": ["Account access > Lost phone or authenticator"]}
+{"split": "test", "query": "broke my phone, locked out because of 2-step verification", "relevant": ["Account access > Lost phone or authenticator"]}
+{"split": "test", "query": "I want to log in with a different email from now on", "relevant": ["Account access > Change your email address"]}
+{"split": "dev", "query": "how do I add extra security with an authenticator app", "relevant": ["Account access > Turn on two-step verification"]}
+{"split": "dev", "query": "can I get my money back for the annual renewal", "relevant": ["Plans and billing > Refunds"]}
+{"split": "test", "query": "we signed up 5 days ago and it is not for us, refund please", "relevant": ["Plans and billing > Refunds"]}
+{"split": "test", "query": "what happens to my data if I stop paying", "relevant": ["Plans and billing > Cancel a subscription"]}
+{"split": "dev", "query": "please cancel my subscription", "relevant": ["Plans and billing > Cancel a subscription"]}
+{"split": "dev", "query": "workspace is read-only after card was declined", "relevant": ["Plans and billing > Failed card payments"]}
+{"split": "test", "query": "I cannot edit anything, it says payment failed", "relevant": ["Plans and billing > Failed card payments"]}
+{"split": "test", "query": "our VAT id is missing on the receipt you gave us", "relevant": ["Plans and billing > Tax details on receipts"]}
+{"split": "dev", "query": "when does a downgrade take effect", "relevant": ["Plans and billing > Change plan"]}
+{"split": "dev", "query": "I made a typo in an invoice I already sent", "relevant": ["Sending invoices > Edit an invoice that was sent"]}
+{"split": "test", "query": "wrong amount on a bill my customer has already received", "relevant": ["Sending invoices > Edit an invoice that was sent"]}
+{"split": "test", "query": "can it nag clients who pay late", "relevant": ["Sending invoices > Automatic reminders"]}
+{"split": "dev", "query": "bill the same client every month automatically", "relevant": ["Sending invoices > Recurring invoices"]}
+{"split": "test", "query": "start my invoice numbers at 500", "relevant": ["Sending invoices > Invoice numbering"]}
+{"split": "dev", "query": "what does it cost when a client pays by card", "relevant": ["Getting paid > Fees"]}
+{"split": "test", "query": "client paid on Monday, when is the money in my bank", "relevant": ["Getting paid > Payout timing"]}
+{"split": "test", "query": "my customer filed a chargeback, what do I do", "relevant": ["Getting paid > Client disputes"]}
+{"split": "dev", "query": "two tiny deposits showed up in my account", "relevant": ["Getting paid > Connect a bank account"]}
+{"split": "dev", "query": "what can a viewer do", "relevant": ["Team and permissions > Roles"]}
+{"split": "test", "query": "an employee left, how do I take away their access", "relevant": ["Team and permissions > Remove a member"]}
+{"split": "test", "query": "my colleague's invite no longer works", "relevant": ["Team and permissions > Invite people"]}
+{"split": "dev", "query": "hand over the account to my business partner", "relevant": ["Team and permissions > Transfer ownership"]}
+{"split": "test", "query": "upload my customer list from Excel", "relevant": ["Import, export and deletion > Import clients from a spreadsheet"]}
+{"split": "dev", "query": "download everything for my accountant", "relevant": ["Import, export and deletion > Export your data"]}
+{"split": "test", "query": "I deleted our workspace by mistake, can it be recovered", "relevant": ["Import, export and deletion > Delete a workspace"]}
+{"split": "dev", "query": "getting 429 from the api", "relevant": ["Integrations and API > API keys and limits"]}
+{"split": "test", "query": "red icon next to invoice after syncing with bookkeeping", "relevant": ["Integrations and API > Sync errors"]}
+{"split": "test", "query": "verify that a webhook really came from you", "relevant": ["Integrations and API > Webhooks"]}
+{"split": "dev", "query": "does the app work on Android 11", "relevant": ["Mobile app > Supported phones"]}
+{"split": "test", "query": "can I write an invoice on a plane without wifi", "relevant": ["Mobile app > Work offline"]}
+{"split": "dev", "query": "not getting alerts on my phone when an invoice is paid", "relevant": ["Mobile app > Notifications"]}
+{"split": "dev", "query": "do you have an office in Berlin I can visit", "relevant": []}
+{"split": "dev", "query": "can I pay my subscription with bitcoin", "relevant": []}
+{"split": "dev", "query": "how do I run payroll for my employees", "relevant": []}
+{"split": "dev", "query": "which is the best accountant in my city", "relevant": []}
+{"split": "dev", "query": "does it track the hours I work on a project", "relevant": []}
+{"split": "dev", "query": "are you hiring developers", "relevant": []}
+{"split": "test", "query": "can I print shipping labels", "relevant": []}
+{"split": "test", "query": "do you offer a student discount", "relevant": []}
+{"split": "test", "query": "how do I file my yearly tax return", "relevant": []}
+{"split": "test", "query": "can I sell my products in an online shop with this", "relevant": []}
+{"split": "test", "query": "what is the weather like tomorrow", "relevant": []}
+{"split": "test", "query": "can you recommend a good laptop", "relevant": []}
+{"split": "test", "query": "does it manage warehouse stock levels", "relevant": []}
+{"split": "test", "query": "is there a phone number I can call at night", "relevant": []}
